@@ -6,8 +6,8 @@ The current version of this tool supports the [k-means](https://en.wikipedia.org
 
 The input for all these methods is file in [JSON](https://www.json.org/) format and the results can be exported by the user in one of the following formats:
 * [CSV](https://en.wikipedia.org/wiki/Comma-separated_values)
-* JSON
-* NVD3 JSON (it is JSON with a bit modified structure, in order to be readily used in visualizations using the NVD3 library).
+* [JSON](https://www.json.org/)
+* [NVD3 JSON](http://nvd3.org/) (it is JSON with a bit modified structure, in order to be readily used in visualizations using the NVD3 library).
 
 There is ***manual*** folder that contains guidelines of how to use the application. Morevoer, in the ***manual/datafiles*** folder there are input files that can be used as example.
 
