@@ -7,4 +7,16 @@ Data analytics methods are used to automatically detect patterns in the data, an
 * Clustering
 * Hypothesis testing
 
+# Visual Analytics
+The visual analytics component is a Web-based front-end component, supported by back-end services, offering a set of data visualization types and means for interacting with them. The end user communicates with the Visual Analytics component by interacting with its GUI. The Visual Analytics component communicates directly with the Data Lake component, in order to visualize the raw sensor data. It also communicates with the Data Analytics component, through the latter’s API, in order to visualize the results of analyses. The following visualisation categories are supported:
+* Time-related visualizations
+* Relative size comparison
+* Multi-variate comparison
+* Graph-based visualizations
+
+
+
+
+
+
 
