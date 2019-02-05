@@ -9,7 +9,23 @@ The input for all these methods is file in [JSON](https://www.json.org/) format 
 * [JSON](https://www.json.org/)
 * [NVD3 JSON](http://nvd3.org/) (it is JSON with a bit modified structure, in order to be readily used in visualizations using the NVD3 library).
 
-There is ***manual*** folder that contains guidelines of how to use the application. Morevoer, in the ***manual/datafiles*** folder there are input files that can be used as example.
+There is ***front-end/manual*** folder that contains guidelines of how to use the application. Morevoer, in the ***front-nd/manual/datafiles*** folder there are input files that can be used as example.
 
-In order to deploy this application the easiest way is to install [XAMPP](https://www.apachefriends.org/index.html) and then copy the source code to the **c:/xampp/htdocs/** (or whichever directory you installed XAMPP in). There is also a docker image available to the [Activage docker registry](https://docker-registry-activage.satrd.es/). You can run it using the following command: **docker run -p 80:80 docker-activage.satrd.es/data-analyser:0.1.0-1st_open_call** (after first you have logged in). The application will be available at the following URL: http://localhost/www/data_analyser/. In case you use a Windows machine, replace *localhost* with *192.168.99.100*.
+In order to deploy this application the easiest way is to install [XAMPP](https://www.apachefriends.org/index.html) and then copy the source code of the front-end to the **c:/xampp/htdocs/** (or whichever directory you installed XAMPP in).
+
+The back-end runs on Node.js server, so Node.js needs to be installed.
+To install the data analysis server, download this repository in a local directory and run the following command from within this directory:
+
+```
+npm install
+```
+
+To run the server, run the following command from within the same directory:
+
+```
+node server.js
+```
+*Makesure that you have installed python 2.7 and the following python libraries: scikit-learn, numpy, scipy
+
+You can check the [DT-AIOTES_docker](https://git.activageproject.eu/Deployment/DT-AIOTES_docker/src/master/Data%20Analyser) repository for instruction of how to deploy this application using docker
 
