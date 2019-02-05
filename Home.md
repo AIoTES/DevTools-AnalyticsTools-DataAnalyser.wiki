@@ -25,7 +25,7 @@ To run the server, run the following command from within the same directory:
 ```
 node server.js
 ```
-*Makesure that you have installed python 2.7 and the following python libraries: scikit-learn, numpy, scipy
+*Makesure that you have installed python 2.7 and the following python libraries: **scikit-learn**, **numpy**, **scipy**
 
 You can check the [DT-AIOTES_docker](https://git.activageproject.eu/Deployment/DT-AIOTES_docker/src/master/Data%20Analyser) repository for instruction of how to deploy this application using docker
 
