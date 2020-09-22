@@ -1,4 +1,4 @@
-**Data Analyser**
+# Data Analyser
 
 The Data Analyser is a web application for experimenting with data analytics methods on a loaded dataset. As a tool it is strongly associated with the Data Lake and Data Analytics. The application uses html and css for the user interface, while utilising JavaScript for calling the needed services.
 
@@ -10,6 +10,8 @@ The input for all these methods is file in [JSON](https://www.json.org/) format 
 * [NVD3 JSON](http://nvd3.org/) (it is JSON with a bit modified structure, in order to be readily used in visualizations using the NVD3 library).
 
 There is ***front-end/manual*** folder that contains guidelines of how to use the application. Morevoer, in the ***front-nd/manual/datafiles*** folder there are input files that can be used as example.
+
+## Deployment
 
 In order to deploy this application the easiest way is to install [XAMPP](https://www.apachefriends.org/index.html) and then copy the source code of the front-end to the **c:/xampp/htdocs/** (or whichever directory you installed XAMPP in).
 
@@ -27,5 +29,9 @@ node server.js
 ```
 *Makesure that you have installed python 2.7 and the following python libraries: **scikit-learn**, **numpy**, **scipy**
 
-You can check the [DT-AIOTES_docker](https://git.activageproject.eu/Deployment/DT-AIOTES_docker/src/master/Data%20Analyser) repository for instruction of how to deploy this application using docker
+
+## Docker deployment
+
+You can check the [DT-AIOTES_docker](https://git.activageproject.eu/Deployment/DT-AIOTES_docker/src/master/Data%20Analyser) repository for instruction of how to deploy this application using docker.
+
 
